@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nadační fond Umění spát | Lepší spánek, lepší život</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    
+    <style>
+        body { font-family: 'Inter', sans-serif; scroll-behavior: smooth; }
+        h1, h2, h3 { font-family: 'Playfair Display', serif; }
+        .hero-gradient {
+            background: linear-gradient(135deg, #0F172A 0%, #1E1B4B 50%, #4338CA 100%);
+        }
+        .fade-in {
+            animation: fadeIn 1.8s ease-out;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(15px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .moon-glow {
+            filter: drop-shadow(0 0 15px rgba(224, 231, 255, 0.4));
+        }
+        .animate-float {
+            animation: float 6s ease-in-out infinite;
+        }
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+    </style>
+</head>
+<body class="bg-[#FAF9F6] text-[#1E1B4B]">
+
+    <nav class="fixed w-full z-50 bg-[#0F172A]/80 backdrop-blur-xl text-white py-4 px-6 flex justify-between items-center border-b border-white/5">
+        <div class="flex items-center gap-3">
+            <svg class="w-8 h-8 text-indigo-300" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79Z"/>
+            </svg>
+            <div class="text-xl font-bold tracking-tighter uppercase leading-none">
+                Umění <span class="block text-xs font-light text-indigo-300 tracking-[0.3em]">spát</span>
+            </div>
+        </div>
+        
+        <div class="hidden md:flex space-x-10 text-xs uppercase tracking-[0.2em] font-medium">
+            <a href="#domov" class="hover:text-indigo-300 transition">Domů</a>
+            <a href="#poslani" class="hover:text-indigo-300 transition">Poslání</a>
+            <a href="#hygiena" class="hover:text-indigo-300 transition">Průvodce</a>
+            <a href="#kontakt" class="hover:text-indigo-300 transition">Kontakt</a>
+        </div>
+        <a href="#darovat" class="bg-indigo-600 hover:bg-indigo-500 px-6 py-2 rounded-full text-sm font-semibold transition shadow-lg">Podpořit nás</a>
+    </nav>
+
+    <section id="domov" class="hero-gradient min-h-screen flex items-center justify-center text-white text-center px-6">
+        <div class="fade-in max-w-5xl">
+            <div class="mb-8 flex justify-center animate-float">
+                <svg class="w-20 h-20 text-indigo-200 moon-glow" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79Z"/>
+                </svg>
+            </div>
+            <div class="mb-4 inline-block tracking-[0.5em] text-sm uppercase text-indigo-300 opacity-80 font-semibold">Nadační fond</div>
+            <h1 class="text-5xl md:text-8xl mb-8 leading-tight">Objevte umění <br>skutečného odpočinku.</h1>
+            <p class="text-lg md:text-2xl mb-12 opacity-80 font-light max-w-2xl mx-auto leading-relaxed text-indigo-50">
+                Kvalitní spánek není náhoda, ale dovednost. Pomáháme vám ji znovu ovládnout skrze vědu, klid a rovnováhu.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-6">
+                <a href="#darovat" class="bg-[#FAF9F6] text-[#0F172A] px-12 py-5 rounded-full font-bold shadow-2xl hover:scale-105 transition transform">Darovat klidný spánek</a>
+                <a href="#poslani" class="border border-white/20 hover:bg-white/5 px-12 py-5 rounded-full transition backdrop-blur-sm">Naše vize</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="hygiena" class="py-32 px-6 max-w-7xl mx-auto">
+        <div class="text-center mb-20">
+            <h2 class="text-4xl md:text-5xl mb-4">5 kroků k umění spát</h2>
+            <p class="opacity-60 uppercase tracking-widest text-sm font-semibold italic">Základy spánkové hygieny</p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-5 gap-10">
+            <div class="group p-8 bg-white rounded-3xl border border-indigo-50 hover:shadow-xl transition-all hover:-translate-y-2">
+                <div class="text-4xl mb-6">🕒</div>
+                <h3 class="text-xl font-bold mb-3">Pravidelnost</h3>
+                <p class="text-sm leading-relaxed opacity-70">Vstávání i usínání v podobný čas nastavuje vaše vnitřní hodiny.</p>
+            </div>
+            <div class="group p-8 bg-white rounded-3xl border border-indigo-50 hover:shadow-xl transition-all hover:-translate-y-2">
+                <div class="text-4xl mb-6">🌑</div>
+                <h3 class="text-xl font-bold mb-3">Absolutní tma</h3>
+                <p class="text-sm leading-relaxed opacity-70">Melatonin se tvoří v temnotě. Zatemněte svou ložnici i svou mysl.</p>
+            </div>
+            <div class="group p-8 bg-white rounded-3xl border border-indigo-50 hover:shadow-xl transition-all hover:-translate-y-2">
+                <div class="text-4xl mb-6">🍵</div>
+                <h3 class="text-xl font-bold mb-3">Zklidnění</h3>
+                <p class="text-sm leading-relaxed opacity-70">Poslední dvě hodiny dne patří relaxaci, nikoliv obrazovkám.</p>
+            </div>
+            <div class="group p-8 bg-white rounded-3xl border border-indigo-50 hover:shadow-xl transition-all hover:-translate-y-2">
+                <div class="text-4xl mb-6">🌬️</div>
+                <h3 class="text-xl font-bold mb-3">Čerstvý vzduch</h3>
+                <p class="text-sm leading-relaxed opacity-70">Teplota kolem 18 stupňů je pro tělo signálem k regeneraci.</p>
+            </div>
+            <div class="group p-8 bg-white rounded-3xl border border-indigo-50 hover:shadow-xl transition-all hover:-translate-y-2">
+                <div class="text-4xl mb-6">🕯️</div>
+                <h3 class="text-xl font-bold mb-3">Rituál</h3>
+                <p class="text-sm leading-relaxed opacity-70">Vytvořte si předvídatelný sled činností, které mozku řeknou: je čas.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="poslani" class="py-32 bg-indigo-50/30">
+        <div class="max-w-5xl mx-auto px-6 grid md:grid-cols-2 gap-20 items-center">
+            <div class="relative">
+                <div class="w-full h-[500px] bg-[url('https://images.unsplash.com/photo-1541781774459-bb2af2f05b55?auto=format&fit=crop&q=80&w=1000')] bg-cover bg-center rounded-[3rem] shadow-2xl"></div>
+                <div class="absolute -bottom-6 -right-6 bg-indigo-950 text-white p-8 rounded-3xl hidden md:block max-w-[250px]">
+                    <p class="italic text-sm opacity-80 leading-relaxed">„Kvalitní odpočinek je investice, která se vrací v každé minutě bdělého dne.“</p>
+                </div>
+            </div>
+            <div>
+                <h2 class="text-4xl mb-8">Poslání fondu</h2>
+                <p class="text-lg leading-relaxed mb-6 opacity-80">
+                    Nadační fond <strong>Umění spát</strong> vznikl, aby vrátil do našich životů zapomenutou dovednost hluboké regenerace. 
+                </p>
+                <p class="text-lg leading-relaxed opacity-80 mb-10">
+                    Nezabýváme se jen teorií. Přinášíme konkrétní nástroje, edukaci a podporu pro ty, kteří se ztratili v kolotoči chronické únavy.
+                </p>
+                <div class="space-y-4">
+                    <div class="flex items-start gap-4">
+                        <div class="bg-indigo-600 text-white p-1 rounded-md text-xs mt-1">✓</div>
+                        <div>
+                            <h4 class="font-bold">Osvěta a edukace</h4>
+                            <p class="text-sm opacity-60">Přednášky pro školy, veřejnost i firmy.</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-4">
+                        <div class="bg-indigo-600 text-white p-1 rounded-md text-xs mt-1">✓</div>
+                        <div>
+                            <h4 class="font-bold">Odborná pomoc</h4>
+                            <p class="text-sm opacity-60">Propojování s experty na spánkovou medicínu.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="darovat" class="py-32 px-6 text-center">
+        <div class="max-w-4xl mx-auto bg-gradient-to-br from-[#0F172A] to-[#1E1B4B] text-white p-16 rounded-[4rem] shadow-2xl border border-indigo-400/20">
+            <h2 class="text-4xl md:text-5xl mb-6">Darujte klidnou noc</h2>
+            <p class="mb-12 opacity-70 text-lg max-w-xl mx-auto">Váš finanční dar nám pomůže šířit důležitost spánku tam, kde je nejvíce potřeba.</p>
+            <div class="flex flex-wrap justify-center gap-4 mb-10">
+                <button class="px-8 py-4 bg-white/5 border border-white/10 rounded-2xl hover:bg-white/15 transition-all font-semibold">300 Kč</button>
+                <button class="px-8 py-4 bg-white/5 border border-white/10 rounded-2xl hover:bg-white/15 transition-all font-semibold">500 Kč</button>
+                <button class="px-8 py-4 bg-white/10 border border-indigo-500/50 rounded-2xl hover:bg-white/20 transition-all font-bold">Vlastní částka</button>
+            </div>
+            <button class="bg-indigo-600 hover:bg-indigo-500 text-white px-16 py-5 rounded-full font-bold text-xl transition-all hover:scale-105 shadow-xl shadow-indigo-900/40">Přispět fondu</button>
+        </div>
+    </section>
+
+    <footer id="kontakt" class="py-20 px-6 bg-[#0F172A] text-indigo-200/50 border-t border-white/5">
+        <div class="max-w-7xl mx-auto grid md:grid-cols-3 gap-12 items-center">
+            <div class="flex items-center gap-3 justify-center md:justify-start">
+                <svg class="w-6 h-6 text-indigo-400" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79Z"/>
+                </svg>
+                <div class="text-lg font-bold text-white tracking-tighter uppercase leading-none">
+                    Umění <span class="block text-[10px] font-light text-indigo-400 tracking-[0.3em]">spát</span>
+                </div>
+            </div>
+            <div class="text-center space-y-1">
+                <p class="text-white font-medium">info@umenispat.cz</p>
+                <p class="text-sm">Nadační fond Umění spát</p>
+            </div>
+            <div class="flex justify-center md:justify-end space-x-8 text-white/80 text-sm">
+                <a href="#" class="hover:text-indigo-400 transition">Instagram</a>
+                <a href="#" class="hover:text-indigo-400 transition">Facebook</a>
+            </div>
+        </div>
+        <div class="text-center mt-16 text-[10px] uppercase tracking-[0.4em] opacity-30">
+            © 2026 Umění spát. Klid začíná v noci.
+        </div>
+    </footer>
+
+</body>
+</html>
